@@ -29,44 +29,13 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)`
 ## Android Studio & SDK Installation 
 * Download Android Studio for windows from [here](https://developer.android.com/studio/index.html)
 * Proceed Next and install android studio
-* Open Android studio and create a new project like below,
-![screenshot]()
-![screenshot]()
-* Select Marshmallow from dropdown below
-![screenshot]()
-![screenshot]()
-![screenshot]()
-![screenshot]()
-
-* Once Project window is auto launched, click on `Install missing platform and sync Project` options from message as shown below:
-
-![screenshot]()
-![screenshot]()
-![screenshot]()
+* Open Android studio and create a new project
+* Once Project window is auto launched, click on `Install missing platform and sync Project` options from message:
 
 * Wait until gradle sync to be successful.
 * Download and Install HAXM for windows from [here](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager-end-user-license-agreement) 
-* Then Switch to Android Studio again and then Select `AVD Manager` icon in tool bar as shown in below image:
-
-![screenshot]()
-![screenshot]()
-
-* Select `Nexus 6` option and proceed next as shown below:
-
-![screenshot]()
-
-* Select `Nougat (Download)` and click `Download` option next to Nougat as shown below:
-
-![screenshot]()
-
-* Wait until Nougat is downloaded and click `Next`
-![screenshot]()
-
-![screenshot]()
-
+* Then Switch to Android Studio again and then Select `AVD Manager` icon in tool bar:
 * Start Android Emulator as shown below:
-![screenshot]()
-![screenshot]()
 
 ### Configure Android Environment Variables:
 **(DONT DELETE ANY EXISTING PATHS WHILE SETTING BELOW)**
