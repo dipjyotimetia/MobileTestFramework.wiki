@@ -5,7 +5,7 @@
 * Click Install option to proceed with installation.
 * Once Installation is finished, open command prompt and run `node -v` to check whether it node version installed is returned. e.g 
 `$ node -v` <br/> 
-`$ v10.15.0`
+`$ v12.2.0`
 
 ## Java 8 JDK Installation
 * Download Java 8 JDK from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
@@ -22,7 +22,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)`
 
 ## Appium Installation
 * Open commandprompt as admin and run `npm install -g windows-build-tools` (takes a while to complete)
-* Open command prompt or terminal and type `npm install -g appium@beta` to install appium globally.
+* Open command prompt or terminal and type `npm install -g appium` to install appium globally.
 * Wait for installation to be completed successfully
 * Check whether Appium is installed properly from command prompt through `appium --version` command.
 
