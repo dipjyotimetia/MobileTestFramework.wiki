@@ -4,4 +4,4 @@ In the right hand side all pages different topics are mentioned
 
 **Architecture of the framework**  
 
-<img src="https://github.com/TestautoDev/Tricks-And-Tips/blob/master/architecture.png" width="600">
+<img src="https://github.com/dipjyotimetia/MobileTestFramework/blob/master/docs/FrameworkArchitecture.png" width="700">
