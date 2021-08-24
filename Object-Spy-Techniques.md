@@ -9,6 +9,16 @@ Download appium desktop
 * Click on file and then new session window
 <img src="https://github.com/dipjyotimetia/MobileTestFramework/blob/master/docs/appium/appium3.png" width="600">
 
+### Android Emulator Config
+```json
+{
+  "platformName": "Android",
+  "applicationName": "UiAutomator2",
+  "appPackage": "com.booking",
+  "appActivity": ".startup.HomeActivity"
+}
+```
+
 * Configure the emulator details and start the session
 <img src="https://github.com/dipjyotimetia/MobileTestFramework/blob/master/docs/appium/appium4.png" width="900">
 
