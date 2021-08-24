@@ -23,3 +23,5 @@ Type following command in terminal to set Proper “Xcode” Verison, Required f
 $ sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
 ```
 https://krishnachetan.medium.com/setup-appium-on-mac-1e06f1178427
+
+https://www.swtestacademy.com/how-to-install-appium-on-mac/
